@@ -38,7 +38,7 @@ Total: **5,194** lines of code across **76** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 20,167 · **Forks**: 1,392 · **Open issues**: 260 · **Contributors**: 68
+- **Stars**: 20,170 · **Forks**: 1,393 · **Open issues**: 260 · **Contributors**: 68
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **5,194** lines of code across **76** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-06-02 | 0 | 7 | 1 | 0 | 5 | 10 |
-| 360d | 2025-12-04 | 3 | 41 | 3 | 9 | 7 | 58 |
-| last720d | 2024-12-09 | 3 | 44 | 3 | 18 | 9 | 83 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-03 | 0 | 7 | 1 | 0 | 5 | 10 |
+| 360d | 2025-12-05 | 3 | 41 | 3 | 9 | 7 | 58 |
+| last720d | 2024-12-10 | 3 | 44 | 3 | 18 | 9 | 83 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kubectx lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:07:22Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:55:07Z._
