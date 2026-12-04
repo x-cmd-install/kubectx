@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,191 · **Forks**: 1,396 · **Open issues**: 260 · **Contributors**: 68
+- **Stars**: 20,206 · **Forks**: 1,396 · **Open issues**: 260 · **Contributors**: 68
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-04 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-04 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-06 | 0 | 7 | 1 | 0 | 5 | 10 |
-| 360d | 2025-12-08 | 3 | 41 | 3 | 9 | 7 | 58 |
-| last720d | 2024-12-13 | 3 | 44 | 3 | 18 | 9 | 83 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-07 | 0 | 7 | 1 | 0 | 5 | 10 |
+| 360d | 2025-12-09 | 3 | 41 | 3 | 9 | 7 | 58 |
+| last720d | 2024-12-14 | 3 | 44 | 3 | 18 | 9 | 83 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for kubectx lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:37:35Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:46:43Z._
