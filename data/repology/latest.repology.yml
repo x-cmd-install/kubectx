@@ -1,21 +1,47 @@
-- repo: wakemeops
-  subrepo: devops
-  binname: kubectx
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: kubectx
+  binnames:
+    - kubectx
   visiblename: kubectx
-  version: 0.10.0
-  origversion: 0.10.0-3~ops2deb
-  status: legacy
+  version: 0.11.0
+  origversion: 0.11.0-2
+  status: newest
   maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kubectx
+    - team+kubernetes@tracker.debian.org
+    - arthurbdiniz@gmail.com
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: nix_stable_24_11
+  srcname: kubectx
   visiblename: kubectx
   version: 0.9.5
-  origversion: 0.9.5-3~ops2deb
-  status: legacy
+  origversion: null
+  status: outdated
+  summary: Fast way to switch between clusters and namespaces in kubectl!
   maintainers:
-    - ops2deb@upciti.com
+    - jl@lafuente.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: kubectx
+  visiblename: kubectx
+  version: 0.9.5
+  origversion: null
+  status: outdated
+  summary: Fast way to switch between clusters and namespaces in kubectl!
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - Apache-2.0
+- repo: homebrew
+  srcname: kubectx
+  visiblename: kubectx
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Tool that can switch between kubectl contexts easily and create aliases
 - repo: nix_stable_25_11
   srcname: kubectx
   visiblename: kubectx
@@ -27,58 +53,28 @@
     - jl@lafuente.me
   licenses:
     - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
+- repo: homebrew
   srcname: kubectx
-  binname: kubectx
   visiblename: kubectx
-  version: 0.9.4
-  origversion: 0.9.4-r14
-  status: outdated
-  summary: Faster way to switch between clusters and namespaces in kubectl
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
+  version: 0.11.0
+  origversion: null
+  status: newest
+  summary: Tool that can switch between kubectl contexts easily and create aliases
+- repo: debian_14
+  subrepo: forky/main
   srcname: kubectx
-  binname: kubectx-fish-completion
-  visiblename: kubectx-fish-completion
-  version: 0.9.4
-  origversion: 0.9.4-r14
-  status: outdated
-  summary: Fish completions for kubectx
+  binnames:
+    - kubectx
+  visiblename: kubectx
+  version: 0.11.0
+  origversion: 0.11.0-2
+  status: newest
   maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: kubectx
-  binname: kubectx-bash-completion
-  visiblename: kubectx-bash-completion
-  version: 0.9.4
-  origversion: 0.9.4-r14
-  status: outdated
-  summary: Bash completions for kubectx
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: kubectx
-  binname: kubectx-zsh-completion
-  visiblename: kubectx-zsh-completion
-  version: 0.9.4
-  origversion: 0.9.4-r14
-  status: outdated
-  summary: Zsh completions for kubectx
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
+    - team+kubernetes@tracker.debian.org
+    - arthurbdiniz@gmail.com
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: alpine_3_18
   subrepo: community
   srcname: kubectx
@@ -209,6 +205,21 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: kubectx
+  binnames:
+    - kubectx
+  visiblename: kubectx
+  version: 0.11.0
+  origversion: 0.11.0-2
+  status: newest
+  maintainers:
+    - team+kubernetes@tracker.debian.org
+    - arthurbdiniz@gmail.com
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: alpine_3_20
   subrepo: community
   srcname: kubectx
@@ -431,6 +442,58 @@
   licenses:
     - Apache-2.0
 - repo: alpine_3_24
+  subrepo: community
+  srcname: kubectx
+  binname: kubectx-zsh-completion
+  visiblename: kubectx-zsh-completion
+  version: 0.11.0
+  origversion: 0.11.0-r4
+  status: newest
+  summary: Zsh completions for kubectx
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kubectx
+  binname: kubectx
+  visiblename: kubectx
+  version: 0.11.0
+  origversion: 0.11.0-r4
+  status: newest
+  summary: Faster way to switch between clusters and namespaces in kubectl
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kubectx
+  binname: kubectx-bash-completion
+  visiblename: kubectx-bash-completion
+  version: 0.11.0
+  origversion: 0.11.0-r4
+  status: newest
+  summary: Bash completions for kubectx
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kubectx
+  binname: kubectx-fish-completion
+  visiblename: kubectx-fish-completion
+  version: 0.11.0
+  origversion: 0.11.0-r4
+  status: newest
+  summary: Fish completions for kubectx
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
   subrepo: community
   srcname: kubectx
   binname: kubectx-zsh-completion
@@ -559,36 +622,6 @@
     - czchen@debian.org
   categories:
     - misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: kubectx
-  binnames:
-    - kubectx
-  visiblename: kubectx
-  version: 0.11.0
-  origversion: 0.11.0-2
-  status: newest
-  maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbdiniz@gmail.com
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: kubectx
-  binnames:
-    - kubectx
-  visiblename: kubectx
-  version: 0.11.0
-  origversion: 0.11.0-2
-  status: newest
-  maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbdiniz@gmail.com
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: deepin_25
   subrepo: community
   srcname: kubectx
@@ -604,21 +637,6 @@
     - czchen@debian.org
   categories:
     - devel
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: kubectx
-  binnames:
-    - kubectx
-  visiblename: kubectx
-  version: 0.11.0
-  origversion: 0.11.0-2
-  status: newest
-  maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbdiniz@gmail.com
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: gentoo
   srcname: app-admin/kubectx
   visiblename: app-admin/kubectx
@@ -636,21 +654,6 @@
     - MIT
   categories:
     - app-admin
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: kubectx
-  binnames:
-    - kubectx
-  visiblename: kubectx
-  version: 0.9.5
-  origversion: 0.9.5-2
-  status: outdated
-  maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbdiniz@gmail.com
-    - czchen@debian.org
-  categories:
-    - universe/misc
 - repo: gentoo
   srcname: app-admin/kubectx
   visiblename: app-admin/kubectx
@@ -667,20 +670,6 @@
     - MIT
   categories:
     - app-admin
-- repo: homebrew
-  srcname: kubectx
-  visiblename: kubectx
-  version: 0.11.0
-  origversion: null
-  status: newest
-  summary: Tool that can switch between kubectl contexts easily and create aliases
-- repo: homebrew
-  srcname: kubectx
-  visiblename: kubectx
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Tool that can switch between kubectl contexts easily and create aliases
 - repo: kali_rolling
   subrepo: main
   srcname: kubectx
@@ -806,29 +795,19 @@
     - jl@lafuente.me
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: kubectx
-  visiblename: kubectx
-  version: 0.9.5
-  origversion: null
-  status: outdated
-  summary: Fast way to switch between clusters and namespaces in kubectl!
-  maintainers:
-    - jl@lafuente.me
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: kubectx
-  visiblename: kubectx
-  version: 0.9.5
-  origversion: null
-  status: outdated
-  summary: Fast way to switch between clusters and namespaces in kubectl!
-  maintainers:
-    - jl@lafuente.me
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: kubectx
+  visiblename: kubectx
+  version: 0.11.0
+  origversion: null
+  status: newest
+  summary: Fast way to switch between clusters and namespaces in kubectl
+  maintainers:
+    - jl@lafuente.me
+    - prinn.dev@pm.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: kubectx
   visiblename: kubectx
   version: 0.11.0
@@ -864,26 +843,15 @@
     - kubectx-zsh-completion
   visiblename: kubectx
   version: 0.11.0
-  origversion: 0.11.0-1.5
+  origversion: 0.11.0-1.6
   status: newest
   summary: Faster way to switch between clusters and namespaces in kubectl
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: kubectx
-  binname: kubectx
-  visiblename: kubectx
-  version: 0.11.0
-  origversion: 0.11.0-1
-  status: newest
-  summary: Utility to manage and switch between kubectl contexts and Kubernetes namespaces
-  licenses:
-    - Apache-2.0
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: kubectx
   binnames:
     - kubectx
@@ -898,7 +866,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: kubectx
   binnames:
     - kubectx
@@ -1040,6 +1008,21 @@
     - czchen@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: kubectx
+  binnames:
+    - kubectx
+  visiblename: kubectx
+  version: 0.9.5
+  origversion: 0.9.5-2
+  status: outdated
+  maintainers:
+    - team+kubernetes@tracker.debian.org
+    - arthurbdiniz@gmail.com
+    - czchen@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: kubectx
@@ -1109,6 +1092,24 @@
   visiblename: kubectx
   version: 0.10.2
   origversion: 0.10.2-3~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kubectx
+  visiblename: kubectx
+  version: 0.10.0
+  origversion: 0.10.0-3~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kubectx
+  visiblename: kubectx
+  version: 0.9.5
+  origversion: 0.9.5-3~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
