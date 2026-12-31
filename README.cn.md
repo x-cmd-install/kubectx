@@ -48,7 +48,7 @@ x install kubectx
 
 ## 流行度
 
-- **Star**: 20,221 · **Fork**: 1,399 · **开放 issue**: 260 · **贡献者**: 68
+- **Star**: 20,220 · **Fork**: 1,399 · **开放 issue**: 260 · **贡献者**: 68
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install kubectx
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-07-03 | 0 | 5 | 1 | 0 | 5 | 8 |
-| 360d | 2026-01-04 | 3 | 41 | 2 | 9 | 7 | 58 |
-| last720d | 2025-01-09 | 3 | 43 | 3 | 17 | 9 | 82 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-07-04 | 0 | 5 | 1 | 0 | 5 | 8 |
+| 360d | 2026-01-05 | 3 | 41 | 2 | 9 | 7 | 58 |
+| last720d | 2025-01-10 | 3 | 43 | 3 | 17 | 9 | 82 |
 
 ## Release 资产
 
@@ -97,6 +97,23 @@ x install kubectx
 | [kubens_v0.11.0_windows_armv7.zip](https://github.com/ahmetb/kubectx/releases/download/v0.11.0/kubens_v0.11.0_windows_armv7.zip) | 7.9 MiB | `native/win/x64` |
 | [kubens_v0.11.0_windows_x86_64.zip](https://github.com/ahmetb/kubectx/releases/download/v0.11.0/kubens_v0.11.0_windows_x86_64.zip) | 8.4 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kubectx) 上共有 **86** 个发行版报告此项目。**36** 个 ✅ 已是最新上游版本，**43** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.11.0` | ✅ latest |
+| Debian 14 | `0.11.0` | ✅ latest |
+| Debian 13 | `0.9.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.9.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.5` | ⚠️ outdated |
+| Arch | `0.11.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.11.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.11.0` | ✅ latest |
+
 ## 改进这些数据
 
 kubectx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kubectx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +123,4 @@ kubectx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:39:39Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:42:39Z._
